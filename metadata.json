@@ -1,0 +1,6 @@
+{
+  "name": "Zero to Hero SWE Interview Prep",
+  "description": "A premium spaced-repetition flashcard application for software engineering roles, featuring data structures, system design, and distributed architectural patterns with 10+ YOE senior-level questions, search, tagging, progress tracking, and study notes export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
